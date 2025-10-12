@@ -10,4 +10,6 @@ do
 	echo $N
 	sleep 1
 	N=$((N-1))
-done 
+done
+
+echo "Liftoff!" 
