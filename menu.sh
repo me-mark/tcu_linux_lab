@@ -6,4 +6,19 @@ echo "3) Show logged-in users"
 echo "4) Exit"
 
 read -p "Enter a choice: " choice
-echo "Choosen choice: $choice"
+
+case $choice in
+	1)
+		echo "Date: $(date)"
+		;;
+	2)
+		echo "Current directory: $(pwd)"
+		;;
+	3)
+		echo "Logged-in users: $(who)"
+		;;
+	4)
+		echo "Exiting menu..."
+		exit 1
+		;;
+esac
