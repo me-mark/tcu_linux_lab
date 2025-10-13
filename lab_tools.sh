@@ -3,4 +3,8 @@
 function showdate() {
 	echo "Current date and time: $(date)" 
 }
-showdate
+function show_user() {
+	echo "Username: $USER"
+	echo "Hostname: $HOSTNAME"
+}
+show_user
