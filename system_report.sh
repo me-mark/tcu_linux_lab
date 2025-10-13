@@ -22,5 +22,4 @@ case $choice in
 	3)
 		exit 1
 		;;
-esac
-	
+esac	
