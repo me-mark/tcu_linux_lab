@@ -1,4 +1,4 @@
-#!bin/bash
+#!/bin/bash
 
 function show_date() {
 	echo "Current date and time: $(date)" 

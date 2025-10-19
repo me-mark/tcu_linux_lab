@@ -1,4 +1,4 @@
-#!bin/bash
+#!/bin/bash
 
 function show_uptime() {
 	echo "System uptime: $(uptime)"
